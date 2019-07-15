@@ -13,5 +13,5 @@
 
 #### Other lists
 
-[Wikipedia List of URI schemes](https://en.wikipedia.org/wiki/List_of_URI_schemes)
-[IANA List of URI schemes](https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml)
+* [Wikipedia List of URI schemes](https://en.wikipedia.org/wiki/List_of_URI_schemes)
+* [IANA List of URI schemes](https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml)
