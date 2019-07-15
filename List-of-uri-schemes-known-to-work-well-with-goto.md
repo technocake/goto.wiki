@@ -1,8 +1,9 @@
-| Scheme | RFC or IANA | Other references |
+| Scheme | RFC / IANA | Other references |
 | -----| -------------------------------------------------------------------|---|
 | http | [RFC 2616 http URL](https://tools.ietf.org/html/rfc2616#section-3.2.2) | |
 | file | [RFC 8089 The "file" URI scheme](https://tools.ietf.org/html/rfc8089#section-2) | |
 | sms | [RFC 5724 The "sms" URI scheme](https://tools.ietf.org/html/rfc5724#section-2) | [Apple SMS Links](https://developer.apple.com/library/archive/featuredarticles/iPhoneURLScheme_Reference/SMSLinks/SMSLinks.html#//apple_ref/doc/uid/TP40007899-CH7-SW1)|
+| tel | [RFC 3966 The tel URI for Telephone Numbers](https://tools.ietf.org/html/rfc3966#section-3) | [Apple Phone links](https://developer.apple.com/library/archive/featuredarticles/iPhoneURLScheme_Reference/PhoneLinks/PhoneLinks.html#//apple_ref/doc/uid/TP40007899-CH6-SW1) |
 | steam | [IANA Steam](https://www.iana.org/assignments/uri-schemes/prov/steam) | [Steam browser protocol](https://developer.valvesoftware.com/wiki/Steam_browser_protocol) | 
 | slack | | [Deep linking into Slack clients](https://api.slack.com/docs/deep-linking) | 
 | spotify | [IANA Spotify](https://www.iana.org/assignments/uri-schemes/prov/spotify) | [Content Linking Guide](https://developer.spotify.com/documentation/general/guides/content-linking-guide/) | 
