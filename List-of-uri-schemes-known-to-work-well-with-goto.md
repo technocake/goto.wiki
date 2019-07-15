@@ -10,4 +10,8 @@
 | http://maps.apple.com/ | macOS ||[Apple Map Links](https://developer.apple.com/library/archive/featuredarticles/iPhoneURLScheme_Reference/MapLinks/MapLinks.html#//apple_ref/doc/uid/TP40007899-CH5-SW1)
 
 
+
+#### Other lists
+
 [Wikipedia List of URI schemes](https://en.wikipedia.org/wiki/List_of_URI_schemes)
+[IANA List of URI schemes](https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml)
