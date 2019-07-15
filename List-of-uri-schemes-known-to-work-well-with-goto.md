@@ -7,3 +7,6 @@
 | steam | [IANA Steam](https://www.iana.org/assignments/uri-schemes/prov/steam) | [Steam browser protocol](https://developer.valvesoftware.com/wiki/Steam_browser_protocol) | 
 | slack | | [Deep linking into Slack clients](https://api.slack.com/docs/deep-linking) | 
 | spotify | [IANA Spotify](https://www.iana.org/assignments/uri-schemes/prov/spotify) | [Content Linking Guide](https://developer.spotify.com/documentation/general/guides/content-linking-guide/) | 
+
+
+[List of URI schemes @ Wikipedia](https://en.wikipedia.org/wiki/List_of_URI_schemes)
